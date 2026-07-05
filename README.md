@@ -21,7 +21,7 @@
 
 This repository pulls near-real-time fire hotspot data from **[NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/)** (Fire Information for Resource Management System) for eight notable Australian bushfire events, cleans and caches it locally, and produces a set of maps and charts to explore how each fire evolved over time and space.
 
-It was built as a **learning / portfolio project** to practice an end-to-end geospatial data analysis workflow:
+It was built as a **learning / portfolio project** to practice an end-to-end geospatial data visualisation and starting analysis workflow:
 
 - 🌐 Calling a real-world REST API with pagination/chunking constraints
 - 🧹 Cleaning and structuring semi-messy satellite data
